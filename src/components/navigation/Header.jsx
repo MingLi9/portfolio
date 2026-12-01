@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import HeaderBubbleComponent from './HeaderBubble';
 import useScrollVisibility from '../hooks/useScrollVisibility';
+import PropTypes from 'prop-types';
 
 const Header = ({ isLookbookPage }) => {
   const scrollDirection = useScrollVisibility();
@@ -36,6 +37,14 @@ const Header = ({ isLookbookPage }) => {
       </div>
     </motion.div>
   );
+};
+
+Header.propTypes = {
+  isLookbookPage: PropTypes.bool,
+};
+
+Header.defaultProps = {
+  isLookbookPage: false,
 };
 
 export default Header;

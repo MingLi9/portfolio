@@ -1,8 +1,9 @@
-import { useLayoutEffect } from 'react';
+import { useLayoutEffect, useMemo } from 'react';
 import { motion, useAnimation } from 'framer-motion';
 import ProjectTemplate from './projectsections/ProjectTemplate';
 import { ProjectTitle1, ProjectTitle2, ProjectTitle3, ProjectText1, ProjectText2, ProjectText3 } from '../text/text';
 import Footer from '../components/navigation/Footer';
+import PropTypes from 'prop-types';
 
 // Image imports
 import SuaraCloudLogo from '../assets/project/SuaraCloudLogo.png';
@@ -28,7 +29,13 @@ const Soulaimanmeskini_nl = [
 ];
 
 const Projects = ({ scrollRef }) => {
-  const controlsArray = [useAnimation(), useAnimation(), useAnimation()];
+  const firstControl = useAnimation();
+  const secondControl = useAnimation();
+  const thirdControl = useAnimation();
+  const controlsArray = useMemo(
+    () => [firstControl, secondControl, thirdControl],
+    [firstControl, secondControl, thirdControl]
+  );
 
   useLayoutEffect(() => {
     const observerOptions = {
@@ -93,6 +100,10 @@ const Projects = ({ scrollRef }) => {
       </div>
     </div>
   );
+};
+
+Projects.propTypes = {
+  scrollRef: PropTypes.object.isRequired,
 };
 
 export default Projects;

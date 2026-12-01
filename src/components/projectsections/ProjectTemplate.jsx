@@ -1,5 +1,6 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { motion } from 'framer-motion';
+import PropTypes from 'prop-types';
 
 const ProjectTemplate = ({ images, title, text: TextComponent, imgStyles = {}, videoStyles = {} }) => {
   useEffect(() => {
@@ -31,13 +32,13 @@ const ProjectTemplate = ({ images, title, text: TextComponent, imgStyles = {}, v
           transition={{ duration: 0.5, ease: "easeInOut" }}
         >
           {images.map((img, index) => (
-            <div key={index+"projectimg"} className="flex items-center justify-center md:p-4 p-2">
+            <div key={index + "projectimg"} className="flex items-center justify-center md:p-4 p-2">
               {img.src.endsWith(".mp4") ? (
                 <video
                   className="rounded-2xl object-cover w-full md:w-4/5"
                   style={videoStyles}
                 >
-                  <track kind='captions'/>
+                  <track kind='captions' />
                   <source src={img.src} type="video/mp4" />
                 </video>
               ) : (
@@ -55,6 +56,19 @@ const ProjectTemplate = ({ images, title, text: TextComponent, imgStyles = {}, v
       </div>
     </section>
   );
+};
+
+ProjectTemplate.propTypes = {
+  images: PropTypes.arrayOf(
+    PropTypes.shape({
+      src: PropTypes.string.isRequired,
+      alt: PropTypes.string.isRequired,
+    })
+  ).isRequired,
+  title: PropTypes.string.isRequired,
+  text: PropTypes.elementType.isRequired,
+  imgStyles: PropTypes.object,
+  videoStyles: PropTypes.object,
 };
 
 export default ProjectTemplate;

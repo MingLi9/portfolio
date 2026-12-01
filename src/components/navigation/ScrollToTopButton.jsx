@@ -1,11 +1,11 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const ScrollToTopButton = () => {
   const [isVisible, setIsVisible] = useState(false);
 
   const toggleVisibility = () => {
-    setIsVisible(window.scrollY > window.innerHeight / 2); 
+    setIsVisible(window.scrollY > window.innerHeight / 2);
   };
 
   const scrollToTop = () => {
@@ -16,7 +16,7 @@ const ScrollToTopButton = () => {
   };
 
   useEffect(() => {
-    const debouncedToggleVisibility = debounce(toggleVisibility, 30); 
+    const debouncedToggleVisibility = debounce(toggleVisibility, 30);
     window.addEventListener('scroll', debouncedToggleVisibility);
     return () => {
       window.removeEventListener('scroll', debouncedToggleVisibility);

@@ -1,3 +1,5 @@
+import PropTypes from 'prop-types';
+
 const NavButton = ({ onClick, isSelected, label }) => {
   return (
     <button
@@ -8,6 +10,16 @@ const NavButton = ({ onClick, isSelected, label }) => {
       <span className="sr-only">{label}</span>
     </button>
   );
+};
+
+NavButton.propTypes = {
+  onClick: PropTypes.func.isRequired,
+  isSelected: PropTypes.bool.isRequired,
+  label: PropTypes.string,
+};
+
+NavButton.defaultProps = {
+  label: 'Go to section',
 };
 
 export default NavButton;

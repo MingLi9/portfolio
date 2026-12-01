@@ -3,6 +3,7 @@ import { motion, useViewportScroll, useTransform } from 'framer-motion';
 import { FaFileAlt } from 'react-icons/fa';
 import CV from '../../assets/mingcv.pdf';
 import Socials from '../Socials';
+import PropTypes from 'prop-types';
 
 const SectionTemplate = ({ imgsource, imgalt, imgtext, title, text: TextComponent, cv = false, socials = false }) => {
   const ref = useRef(null);
@@ -51,6 +52,16 @@ const SectionTemplate = ({ imgsource, imgalt, imgtext, title, text: TextComponen
       </motion.div>
     </section>
   );
+};
+
+SectionTemplate.propTypes = {
+  imgsource: PropTypes.string.isRequired,
+  imgalt: PropTypes.string.isRequired,
+  imgtext: PropTypes.string.isRequired,
+  title: PropTypes.string.isRequired,
+  text: PropTypes.elementType.isRequired,
+  cv: PropTypes.bool,
+  socials: PropTypes.bool,
 };
 
 export default SectionTemplate;

@@ -1,4 +1,5 @@
 import { FaPencilAlt, FaRedo } from 'react-icons/fa';
+import PropTypes from 'prop-types';
 
 const NavDraw = ({ onPencilClick, onResetClick }) => {
   return (
@@ -19,6 +20,11 @@ const NavDraw = ({ onPencilClick, onResetClick }) => {
       </button>
     </div>
   );
+};
+
+NavDraw.propTypes = {
+  onPencilClick: PropTypes.func.isRequired,
+  onResetClick: PropTypes.func.isRequired,
 };
 
 export default NavDraw;

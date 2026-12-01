@@ -8,7 +8,7 @@ export const AboutText1 = () => (
   <p>
     Welcome to my website. My name is <span><mark >Ming Li Janssen</mark></span>,
     and I call Venray in the Netherlands my home. Take a look around and see the projects
-    I have been working on. I'm passionate about being creative, stretching from my music
+    I have been working on. I am passionate about being creative, stretching from my music
     background to my current focus on to the intricate details of <mark>Software Engineering</mark>
     and helping friends and colleagues with <mark>UX/UI design</mark>. My toolbox includes
     a wide variety of languages and tools like Java, C#, React, Kubernetes, Figma.
@@ -18,7 +18,7 @@ export const AboutText1 = () => (
 export const AboutText2 = () => (
   <p>
     I am driven by <mark>curiosity</mark> and a desire to create, constantly seeking new challenges and opportunities to learn.
-    When you explore <Link to="/projects" className="font-semibold text-[#6f02c6] hover:text-opacity-75 transition-opacity duration-300">my projects</Link>, you'll find a blend of creativity and technical expertise in various domains,
+    When you explore <Link to="/projects" className="font-semibold text-[#6f02c6] hover:text-opacity-75 transition-opacity duration-300">my projects</Link>, you will find a blend of creativity and technical expertise in various domains,
     from Software Engineering, design, to hardware. I am always looking for ways to improve and expand my skill set,
     and I am eager to take on new projects that push the boundaries of what I can achieve.
     I am wholly dedicated to my craft, always aiming to deliver nothing less than excellence and push <mark>beyond 100% </mark>
@@ -29,7 +29,7 @@ export const AboutText2 = () => (
 export const AboutText3 = () => (
   <p>
     Beyond Software Engineering, I love to capture moments and <mark>exploring new places.</mark> My <Link to="/hobbies" className="font-semibold text-[#6f02c6] hover:text-opacity-75 transition-opacity duration-300">Hobbies </Link>page shows images of vacations/holidays, friends, nature, myself, and more.
-    It's a glimpse <mark> into my world</mark> outside of work, where I find inspiration and joy in everyday moments.
+    It is a glimpse <mark> into my world</mark> outside of work, where I find inspiration and joy in everyday moments.
     Take a peek and get to know me better! For a more information about me, take a look at my socials.
   </p>
 );

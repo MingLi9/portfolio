@@ -1,4 +1,4 @@
-import { useLayoutEffect } from "react";
+import { useLayoutEffect, useMemo } from "react";
 import { motion, useAnimation } from "framer-motion";
 import Footer from '../components/navigation/Footer';
 import SectionTemplate from "./aboutsections/SectionTemplate";
@@ -16,6 +16,7 @@ import {
 import AboutMeImage1 from "../assets/about/profilepicture1.jpg";
 import AboutMeImage2 from "../assets/about/profilepicture2.jpg";
 import AboutMeImage3 from "../assets/about/profilepicture3.jpeg";
+import PropTypes from 'prop-types';
 
 const aboutSectionsData = [
   {
@@ -46,13 +47,20 @@ const aboutSectionsData = [
   },
 ];
 
-const AboutMe = ({ setShowLogo, scrollRef }) => {
-  const controlsArray = [useAnimation(), useAnimation(), useAnimation(), useAnimation()];
+const AboutMe = ({ scrollRef }) => {
+  const firstControl = useAnimation();
+  const secondControl = useAnimation();
+  const thirdControl = useAnimation();
+  const fourthControl = useAnimation();
+  const controlsArray = useMemo(
+    () => [firstControl, secondControl, thirdControl, fourthControl],
+    [firstControl, secondControl, thirdControl, fourthControl]
+  );
 
   useLayoutEffect(() => {
     const handleScroll = () => {
       const sections = aboutSectionsData.map(({ id }) => document.getElementById(id));
-      const visibleSection = sections.find((section) => {
+      sections.find((section) => {
         const rect = section.getBoundingClientRect();
         return rect.top <= 0 && rect.bottom > 0;
       });
@@ -71,7 +79,7 @@ const AboutMe = ({ setShowLogo, scrollRef }) => {
         scrollContainer.removeEventListener("scroll", debouncedHandleScroll);
       }
     };
-  }, [setShowLogo, scrollRef]);
+  }, [scrollRef]);
 
   useLayoutEffect(() => {
     const observerOptions = {
@@ -146,6 +154,10 @@ const AboutMe = ({ setShowLogo, scrollRef }) => {
       ))}
     </div>
   );
+};
+
+AboutMe.propTypes = {
+  scrollRef: PropTypes.object.isRequired,
 };
 
 export default AboutMe;

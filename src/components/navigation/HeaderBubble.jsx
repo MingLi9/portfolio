@@ -1,6 +1,7 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
+import PropTypes from 'prop-types';
 
 const navItems = [
   { to: "/", label: "About Me" },
@@ -113,6 +114,12 @@ const Headerbubble = () => {
       </motion.div>
     </div>
   );
+};
+
+NavItem.propTypes = {
+  to: PropTypes.string.isRequired,
+  label: PropTypes.string.isRequired,
+  onClick: PropTypes.func.isRequired,
 };
 
 export default Headerbubble;

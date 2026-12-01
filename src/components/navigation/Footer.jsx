@@ -1,4 +1,5 @@
 import { FaGithub, FaInstagram, FaLinkedin } from 'react-icons/fa';
+import PropTypes from 'prop-types';
 
 const Footer = ({ width = '380px', height = '55px' }) => {
   return (
@@ -7,12 +8,12 @@ const Footer = ({ width = '380px', height = '55px' }) => {
       style={{ width, height }}
     >
       <div className="text-sm">
-        &copy; {new Date().getFullYear()} Soulaiman Meskini
+        &copy; {new Date().getFullYear()} Ming Li Janssen
       </div>
       <div className="flex justify-end space-x-4">
         <a
           draggable="false"
-          href="https://github.com/SoulaimanMeskini"
+          href="https://github.com/MingLi9"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#f5f5f5] text-2xl transition-colors duration-300 hover:text-[#6f02c6]"
@@ -22,7 +23,7 @@ const Footer = ({ width = '380px', height = '55px' }) => {
         </a>
         <a
           draggable="false"
-          href="https://www.instagram.com/zwittsal"
+          href="https://www.instagram.com/mingjanssen/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#f5f5f5] text-2xl transition-colors duration-300 hover:text-[#6f02c6]"
@@ -32,7 +33,7 @@ const Footer = ({ width = '380px', height = '55px' }) => {
         </a>
         <a
           draggable="false"
-          href="https://www.linkedin.com/in/soulaiman-meskini-822b761a9/"
+          href="https://www.linkedin.com/in/ming-janssen-038ab915a/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-[#f5f5f5] text-2xl transition-colors duration-300 hover:text-[#6f02c6]"
@@ -43,6 +44,22 @@ const Footer = ({ width = '380px', height = '55px' }) => {
       </div>
     </footer>
   );
+};
+
+Footer.propTypes = {
+  width: PropTypes.oneOfType([
+    PropTypes.string,
+    PropTypes.number,
+  ]),
+  height: PropTypes.oneOfType([
+    PropTypes.string,
+    PropTypes.number,
+  ]),
+};
+
+Footer.defaultProps = {
+  width: '380px',
+  height: '55px',
 };
 
 export default Footer;
