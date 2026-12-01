@@ -1,70 +1,205 @@
-# Getting Started with Create React App
+<a name="readme-top"></a>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<br />
+<br />
+<div align="center">
 
-## Available Scripts
+  <h3 align="center">Portfolio Ming Li Janssen</h3>
 
-In the project directory, you can run:
+  <p align="center">
+    A Personal Portfolio Website: Discover My Identity, Projects, and Work Highlights!
+    <br />
+  </p>
+</div>
 
-### `npm start`
+<!-- ABOUT THE PROJECT -->
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## About The Project
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+In an effort to display my abilities, work, and personal brand, I've crafted a Showcase Portfolio website. This platform not only highlights my expertise in UX/UI design and coding but also serves as a dynamic space to impress and attract future business or conections.
 
-### `npm test`
+Here's why this website stands out:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Demonstrates Versatility: It showcases a broad spectrum of my skills, from innovative UX/UI design to sophisticated coding, illustrating my comprehensive approach to projects.
 
-### `npm run build`
+- Professional Engagement: The website acts as a bridge for potential conections and businesses to understand my capabilities and envision how we might collaborate on future projects.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Continuous Evolution: As my portfolio of projects expands, the website will be regularly updated to reflect new work, ensuring it remains an accurate representation of my growing skill set and achievements.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+By continuously updating the site with newer projects, I aim to keep it fresh and relevant, ensuring that it serves as an effective tool for showcasing my professional journey and attracting opportunities.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### `npm run eject`
+### Built With
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+The development and design of this portfolio website were made possible through the utilization of the following robust tools and technologies:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+IDEs/Editors :
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+- ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) Developed with Visual Studio Code.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Languages :
 
-## Learn More
+- ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) Structured with HTML5,
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) styled using CSS3,
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) and dynamically interacted with through JavaScript.
 
-### Code Splitting
+Frameworks :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) Managed dependencies with PNPM
 
-### Analyzing the Bundle Size
+- ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) Built on the Node.js runtime environment.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) Coded with React.
 
-### Making a Progressive Web App
+- ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) Bundled and optimized with Vite.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+- ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) Navigated with React Router.
 
-### Advanced Configuration
+Libraries :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) Enhanced animations with Framer Motion.
 
-### Deployment
+- ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) Styled with the CSS framework TailwindCSS.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+- ![React Icons](https://img.shields.io/badge/react_icons-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) Icons provided by React Icons for visual enhancement
 
-### `npm run build` fails to minify
+Artificial Intelligence :
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) Leveraged ChatGPT for assistance.
+
+Browser used :
+
+- ![Opera](https://img.shields.io/badge/Opera-FF1B2D?style=for-the-badge&logo=Opera&logoColor=white) Preferred Browser for Testing
+
+CI used :
+
+- ![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) Continuous Integration and Deployment facilitated by GitLab CI.
+
+Design tool :
+
+- ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) UI/UX designs prototyped with Figma.
+
+Developer/Forums :
+
+- ![CodePen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white) Inspiration drawn from CodePen.
+
+- ![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white) Debugging on Stack Overflow.
+
+Hosting:
+
+- ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) Deployed on Vercel
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- GETTING STARTED -->
+
+## Installation
+
+Here’s how you can set up your local development environment. This project doesn’t rely for now on any external dependencies or services, except for any APIs you choose to integrate.
+
+### 1. Clone the repository
+
+To get started with the project, clone the repository to your local machine:
+
+```sh
+git clone https://https://git.fhict.nl/I464250/porfolio-2024
+```
+
+### 2. Install dependencies
+
+Navigate to the project directory and install the required dependencies using pnpm:
+
+```sh
+cd Project-Name
+pnpm install
+```
+
+### 3. API Comming soon!
+
+```sh
+   echo "REACT_APP_API_KEY=YOUR_API_KEY" > .env
+```
+
+### 4. Start the development server
+
+Start the local development server using Vite, which should open the project in your default web browser. If not, visit http://localhost:3000 manually.
+
+```sh
+   pnpm run dev
+```
+
+The porfolio project should now be up and running!
+
+<!-- USAGE EXAMPLES -->
+
+## Usage
+
+The website is designed to guide you through the portfolio website, which includes sections like 'About Me', 'Lookbook', and 'Projects'. Each section is designed to showcase different aspects of my work and who I am.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- ROADMAP -->
+
+## Roadmap
+
+- [x] React project
+- [x] React Router
+- [x] Multiable pages
+- [x] Header
+- [x] React -> React Vite
+- [x] Styled components -> TailwindCSS
+- [x] PDF CV made
+- [ ] Favicon
+- [ ] [Figma clickable](https://www.figma.com/file/your_figma_file_link)
+- [ ] Eyes component
+  - [x] following cursor
+  - [ ] responsive
+  - [ ] drawing with the eyes
+  - [ ] bug fixes
+- [ ] About Me page
+  - [x] scrolling sections
+  - [x] content information
+  - [ ] Cv downloadable
+  - [ ] updated layout ( more spacing)
+  - [ ] contact page functional
+  - [ ] bug fixes
+- [ ] Lookbook page
+  - [x] images
+  - [ ] Firebase Img gallery
+  - [ ] Anitmation
+- [ ] Projects page
+  - [ ] Sections added
+  - [ ] Projects content
+- [ ] Animations
+  - [ ] SVG logo animations
+  - [x] fade in fade out
+  - [x] page loader
+  - [ ] lookbook img animations (optional)
+
+<!-- CONTACT -->
+
+## Contact
+
+Soulaiman Meskini - [@Fontys mail](s.meskini@student.fontys.nl) - soulaimanmeskini@gmail.com
+
+Project Link: [Gitlab](https://git.fhict.nl/I464250/porfolio-2024)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- ACKNOWLEDGMENTS -->
+
+## Acknowledgments
+
+This section is to acknowledge resources and inspiration that helped me build the project.
+
+- [Youtube playlist](https://www.youtube.com/playlist?list=PLzfUZSu68nNyIHkZhS51bP7aAY4XhtkOB&jct=pDwNQawO9jbrson9UW41ETcE-keyxg)
+- [Font Awesome](https://fontawesome.com)
+- [React Icons](https://react-icons.github.io/react-icons/search)
+- [Framer motion](https://www.framer.com/motion/examples/)
+- [TailwindCSS](https://tailwindcss.com/docs/border-radius)
+- [Buildinamsterdam](https://www.buildinamsterdam.com/cases)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
