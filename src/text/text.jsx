@@ -71,15 +71,13 @@ export const ProjectText2 = () => (
 
 export const ProjectText3 = () => (
   <p>
-    <p>
-      During my study at Gilde opleidingen and Fontys, I have been involved in various projects,
-      including the development of the portfolio website for my friend Soulaiman Meskini. This
-      project was a great opportunity for me to apply my skills and knowledge in a real-world
-      setting. He made the designs and I tought him how he could aproach the challenges he created.
-      Needless to say, we worked together to create a visually appealing and user-friendly website
-      that effectively showcases his work and achievements. The project was a great success,
-      so much so that I could reuse the base code for my own portfolio website.
-    </p>
+    During my study at Gilde opleidingen and Fontys, I have been involved in various projects,
+    including the development of the portfolio website for my friend Soulaiman Meskini. This
+    project was a great opportunity for me to apply my skills and knowledge in a real-world
+    setting. He made the designs and I tought him how he could aproach the challenges he created.
+    Needless to say, we worked together to create a visually appealing and user-friendly website
+    that effectively showcases his work and achievements. The project was a great success,
+    so much so that I could reuse the base code for my own portfolio website.
     <a
       href="https://soulaimanmeskini.nl"
       target="_blank"
