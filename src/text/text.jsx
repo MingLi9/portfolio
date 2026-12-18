@@ -6,6 +6,7 @@ export const AboutTitle3 = "Hobbies and Interests";
 
 export const AboutText1 = () => (
   <p>
+
     Welcome to my website. My name is <span><mark>Ming Li Janssen</mark></span>, and I call Venray in the Netherlands my home. Take a look around and see the projects I have been working on. I am passionate about being creative, stretching from my music background to my current focus on to the intricate details of <mark>Software Engineering</mark> and helping friends and colleagues with <mark>UX/UI design</mark>. My toolbox includes a wide variety of languages and tools like Java, C#, React, Kubernetes, Figma.
   </p>
 );
